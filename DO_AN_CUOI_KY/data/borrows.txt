@@ -1,0 +1,6 @@
+recordId|bookId|borrowerName|borrowDate|dueDate|isReturned
+PM0001|BK001|Nguyễn Văn An|2026-12-01|2026-12-15|false
+PM0002|BK011|Trần Thị Bình|2026-12-15|2026-12-29|false
+PM0003|BK008|Lê Minh Châu|2026-11-20|2026-12-04|false
+PM0004|BK003|Phạm Quốc Dũng|2026-12-05|2026-12-19|true
+PM0005|BK010|Hoàng Gia Hân|2026-12-18|2027-01-01|false
